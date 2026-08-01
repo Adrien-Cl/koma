@@ -35,4 +35,10 @@ return [
         ],
     ],
 
+    'jikan' => [
+        'base_url' => env('JIKAN_BASE_URL', 'https://api.jikan.moe/v4'),
+        // Jikan's rate limit is 3 req/s — never cache for less than 24h.
+        'cache_ttl' => (int) env('JIKAN_CACHE_TTL_HOURS', 24),
+    ],
+
 ];
